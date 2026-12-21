@@ -1,0 +1,32 @@
+name = "homenest-ai-backend"
+description = "Cloudflare Worker backend for HomeNest AI Support Copilot"
+
+# Workers runtime compatibility date - required for all Workers projects
+compatibility_date = "2026-01-01"
+
+# Add the Workers KV namespace bindings here if needed
+# kv_namespace = "@kv"
+
+[env]
+  # Airtable credentials - set these as Cloudflare Secrets
+  # To set: nwr secret put AIRTABLE_API_KEY your_api_key_here
+  #          nwr secret put AIRTABLE_BASE_ID your_base_id_here
+  #          nwr secret put AIRTABLE_ORDERS_TABLE Orders
+  #          nwr secret put AIRTABLE_PRODUCTS_TABLE Products
+  #          nwr secret put AIRTABLE_POLICIES_TABLE Company Policies
+  #          nwr secret put AIRTABLE_SUPPORT_CASES_TABLE Support Cases
+
+  AIRTABLE_API_KEY = ""
+  AIRTABLE_BASE_ID = ""
+  AIRTABLE_ORDERS_TABLE = "Orders"
+  AIRTABLE_PRODUCTS_TABLE = "Products"
+  AIRTABLE_POLICIES_TABLE = "Company Policies"
+  AIRTABLE_SUPPORT_CASES_TABLE = "Support Cases"
+
+  # AI model configuration
+  # For Gemini API free tier
+  GEMINI_API_KEY = ""
+
+  # Application settings
+  SUPPORT_EMAIL = "support@homenestliving.example"
+  SUPPORT_HOURS = "Monday–Friday, 9 AM–6 PM Eastern Time"
